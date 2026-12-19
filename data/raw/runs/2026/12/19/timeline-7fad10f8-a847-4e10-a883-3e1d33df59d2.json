@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "runId": "timeline-7fad10f8-a847-4e10-a883-3e1d33df59d2",
+  "source": {
+    "kind": "list_timeline",
+    "listId": "2089423174601670906"
+  },
+  "status": "complete",
+  "stopReason": "frontier_reached",
+  "pages": [
+    {
+      "page": 0,
+      "fetchId": "timeline-c4984272-0342-4193-bc2b-51a4076c54a3",
+      "verifiedCommit": "12dc70105aecb5d13a758d65bbf4d9e10eac1c11"
+    }
+  ],
+  "coverageFrontier": {
+    "publishedAt": "2026-12-19T11:00:00.000Z",
+    "tweetIds": [
+      "2134242339602497860"
+    ]
+  },
+  "catalogRevision": "99a1802886a2fb8167b121b7377d2b3a15dc5f028e1e66da1dda850e17b39408",
+  "listRevision": "4a3c4e7b95a4e7efc6e3d94484a19d84a44335f135bc743f59607954bfa2b227",
+  "startedAt": "2026-12-19T14:09:45.857Z",
+  "finishedAt": "2026-12-19T14:10:00.021Z",
+  "lastVerifiedPageCommit": "12dc70105aecb5d13a758d65bbf4d9e10eac1c11"
+}
